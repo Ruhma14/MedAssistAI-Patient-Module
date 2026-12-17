@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "MedAssist Patient Review",
+    "slug": "medassist-patient-review",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.medassistai.patient"
+    },
+    "ios": {
+      "bundleIdentifier": "com.medassistai.patient"
+    },
+    "plugins": [
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Allow MedAssist AI to use your location to provide emergency assistance."
+        }
+      ],
+      "expo-status-bar",
+      "expo-font",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#F7FAFC",
+          "imageWidth": 200
+        }
+      ],
+      "expo-secure-store"
+    ]
+  }
+}

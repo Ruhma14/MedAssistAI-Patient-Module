@@ -1,0 +1,1 @@
+export const SPECIALTIES = ['All', 'General Physician', 'Dermatologist', 'Cardiologist'];\nexport const LANGUAGES = ['English', 'اردو'];\n
